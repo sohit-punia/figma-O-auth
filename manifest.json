@@ -1,0 +1,19 @@
+{
+  "name": "Google OAuth Plugin",
+  "id": "com.yourdomain.oauthplugin",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://accounts.google.com",
+      "https://oauth2.googleapis.com",
+      "https://www.googleapis.com"
+    ],
+    "devAllowedDomains": [
+      "http://localhost:3000"
+    ],
+    "reasoning": "Needed for Google OAuth and user profile APIs. Localhost only for development."
+  }
+}

@@ -1,0 +1,31 @@
+# Node dependencies
+server/node_modules/
+server/package-lock.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+server/debug.log
+server/error.log
+
+# Environment variables (DO NOT COMMIT SECRETS)
+server/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
+*.code-workspace
+
+# Build/temporary files
+dist/
+build/
+*.log
+*.tmp
+
+# Figma plugin manifest backup
+manifest.backup.json
